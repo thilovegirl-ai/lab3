@@ -1,0 +1,15 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.server.launchMode": "Standard",
+    "files.associations": {
+        "*.jsp": "html",
+        "*.tag": "html",
+        "*.tagx": "html"
+    },
+    "emmet.includeLanguages": {
+        "jsp": "html"
+    },
+    "maven.view": "hierarchical",
+    "java.configuration.maven.userSettings": null
+}
